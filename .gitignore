@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+muse-usage.jsonl
+transcripts.tar.gz
+*.tar.gz
+.env
+wallet.json
